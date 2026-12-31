@@ -14,7 +14,7 @@ This repository is a sales page. It does not contain the source code itself.
 
 | Package | Price | What you get |
 |---|---|---|
-| Source code | **$5,000** | The iOS, Android, Windows and Linux apps. The Android app has 138 extra features. |
+| Source code | **$5,000** | The iOS, Android and Windows apps. The Android app has 138 extra features. |
 | Whole project | **$12,000**, negotiable | The app on Google Play, the brand, the chatgram.uz domain, the users and all the code |
 
 ## Screenshots
@@ -37,7 +37,7 @@ All additions are listed on the [features page](https://chatgram.uz/en/features)
 ## FAQ
 
 **How much does it cost?**
-$5,000 for the source code of all four apps. $12,000, negotiable, for the whole project.
+$5,000 for the source code of all three apps. $12,000, negotiable, for the whole project.
 
 **What license is the code under?**
 The part based on Telegram's code is under the GPL, and it stays under the GPL after the sale. We go through the details before you buy.
@@ -63,8 +63,8 @@ Telegram: https://t.me/shoxxohs
 
 ## По-русски
 
-Chitgram — самостоятельный мессенджер на основе открытого кода Telegram, опубликованный в Google Play. Исходный код приложений для iOS, Android, Windows и Linux продаётся за $5,000. Проект целиком (приложение в Google Play, бренд, домен chatgram.uz, пользователи и весь код) стоит $12,000, цена обсуждается. На часть, основанную на коде Telegram, после продажи по-прежнему действует лицензия GPL. Проект не связан с Telegram. Коды для входа и аккаунты мы не продаём. Пишите: https://t.me/shoxxohs
+Chitgram — самостоятельный мессенджер на основе открытого кода Telegram, опубликованный в Google Play. Исходный код приложений для iOS, Android и Windows продаётся за $5,000. Проект целиком (приложение в Google Play, бренд, домен chatgram.uz, пользователи и весь код) стоит $12,000, цена обсуждается. На часть, основанную на коде Telegram, после продажи по-прежнему действует лицензия GPL. Проект не связан с Telegram. Коды для входа и аккаунты мы не продаём. Пишите: https://t.me/shoxxohs
 
 ## O'zbekcha
 
-Chitgram — Telegramning ochiq kodi asosida yaratilgan, Google Play'ga chiqqan mustaqil messenjer. iOS, Android, Windows va Linux ilovalarining kodi $5,000. To'liq loyiha (Google Play'dagi ilova, brend, chatgram.uz domeni, foydalanuvchilar va barcha kodlar) $12,000, kelishiladi. Telegram kodiga asoslangan qismga sotuvdan keyin ham GPL shartlari amal qiladi. Loyiha Telegramga aloqador emas. Kirish kodlari va akkauntlar sotmaymiz. Yozing: https://t.me/shoxxohs
+Chitgram — Telegramning ochiq kodi asosida yaratilgan, Google Play'ga chiqqan mustaqil messenjer. iOS, Android va Windows ilovalarining kodi $5,000. To'liq loyiha (Google Play'dagi ilova, brend, chatgram.uz domeni, foydalanuvchilar va barcha kodlar) $12,000, kelishiladi. Telegram kodiga asoslangan qismga sotuvdan keyin ham GPL shartlari amal qiladi. Loyiha Telegramga aloqador emas. Kirish kodlari va akkauntlar sotmaymiz. Yozing: https://t.me/shoxxohs
